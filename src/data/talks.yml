@@ -32,6 +32,7 @@
   event: 2026 Winter Simulation Conference
   location: Glasgow, Scotland
   date: '2026-12-08'
+  paper: zhao2026symbolic
   slides: zhao_wsc2026_symbolic_discovery_slides.pdf
   description: 'With Qixian Zhao, Sarah Maisha, Petar Jevtić, and Giulia Pedrielli. Data-Driven Modeling for Digital Twins I session.'
 
