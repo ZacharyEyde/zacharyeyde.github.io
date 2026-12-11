@@ -21,8 +21,19 @@
   abbr: WSC
   event: 2026 Winter Simulation Conference
   location: Glasgow, Scotland
-  date: '2026-12'
+  date: '2026-12-09'
   paper: eyde2026ergminer
+  slides: eyde_wsc2026_ergminer_slides.pdf
+  description: 'With Giulia Pedrielli. Data-Driven Modeling for Digital Twins II session.'
+
+- title: 'Symbolic Discovery of Discrete Event Dynamics from Event Logs'
+  type: talk
+  abbr: WSC
+  event: 2026 Winter Simulation Conference
+  location: Glasgow, Scotland
+  date: '2026-12-08'
+  slides: zhao_wsc2026_symbolic_discovery_slides.pdf
+  description: 'With Qixian Zhao, Sarah Maisha, Petar Jevtić, and Giulia Pedrielli. Data-Driven Modeling for Digital Twins I session.'
 
 - title: 'From Engineering Student to Technology Development at Intel'
   type: talk
